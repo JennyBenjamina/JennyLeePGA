@@ -1,5 +1,12 @@
 import { useEffect, useRef } from "react";
-import { User, Code, Briefcase, Clapperboard } from "lucide-react";
+import {
+  User,
+  Code,
+  Briefcase,
+  Clapperboard,
+  Flag,
+  Trophy,
+} from "lucide-react";
 
 const ExperienceSection = () => {
   const cardsRef = useRef([]);
@@ -14,7 +21,7 @@ const ExperienceSection = () => {
           }
         });
       },
-      { threshold: 0.1 }
+      { threshold: 0.1 },
     );
 
     cardsRef.current.forEach((card) => {
@@ -26,7 +33,23 @@ const ExperienceSection = () => {
 
   const experiences = [
     {
-      title: "Founder & CEO",
+      title: "Lead Assistant Golf Professional",
+      company: "The Quarry at La Quinta",
+      period: "Sep 2026 - Present",
+      description:
+        "Giving lessons, helping lead daily golf operations, and running events at The Quarry at La Quinta, one of America's Top 100 golf courses.",
+      icon: <Trophy className="w-6 h-6 text-primary" />,
+    },
+    {
+      title: "Assistant Golf Professional",
+      company: "The Hideaway Golf Club",
+      period: "Aug 2025 - Aug 2026",
+      description:
+        "Taught lessons, assisted with running tournaments, and monitored pace of play to keep rounds moving smoothly for members and guests.",
+      icon: <Flag className="w-6 h-6 text-primary" />,
+    },
+    {
+      title: "Founder",
       company: "Connect ProAm",
       period: "May 2025 - Present",
       description:

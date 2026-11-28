@@ -106,7 +106,7 @@ const Portfolio = () => {
               <div className="text-center mb-8">
                 <div className="w-32 h-32 bg-gradient-to-br from-purple-200 to-pink-200 rounded-3xl mx-auto mb-4 flex items-center justify-center overflow-hidden">
                   <img
-                    src="https://res.cloudinary.com/djymzrhvb/image/upload/f_auto,q_auto,g_face,c_thumb,w_128,h_128/headshot_zrakr3.jpg"
+                    src="https://res.cloudinary.com/dgnhzhzrg/image/upload/f_auto,q_auto,g_face,c_thumb,w_256,h_256/v1795880463/4A1609CE-8B14-4385-9EFC-C6D5A6893D7CDSC07401.jpg"
                     alt="Jenny Lee Headshot"
                     className="w-full h-full object-cover"
                   />
@@ -252,7 +252,7 @@ const Portfolio = () => {
                 <div className="text-center mb-8 mt-8">
                   <div className="mx-auto mb-4 w-32 aspect-square rounded-3xl bg-gradient-to-br from-purple-200 to-pink-200 flex items-center justify-center overflow-hidden">
                     <img
-                      src="https://res.cloudinary.com/djymzrhvb/image/upload/f_auto,q_auto,w_256,h_256,c_fill/IMG_2151_knmhma_d4034c.jpg"
+                      src="https://res.cloudinary.com/dgnhzhzrg/image/upload/f_auto,q_auto,g_face,c_thumb,w_256,h_256/v1795880463/4A1609CE-8B14-4385-9EFC-C6D5A6893D7CDSC07401.jpg"
                       alt="Jenny Lee Headshot"
                       className="w-full h-full object-cover"
                     />
@@ -361,7 +361,7 @@ const Portfolio = () => {
             <div className="block md:hidden text-center mt-8 mb-6">
               <div className="w-28 h-28 bg-gradient-to-br from-purple-200 to-pink-200 rounded-3xl mx-auto flex items-center justify-center overflow-hidden shadow-lg">
                 <img
-                  src="https://res.cloudinary.com/djymzrhvb/image/upload/f_auto,q_auto,g_face,c_thumb,w_128,h_128/headshot_zrakr3.jpg"
+                  src="https://res.cloudinary.com/dgnhzhzrg/image/upload/f_auto,q_auto,g_face,c_thumb,w_256,h_256/v1795880463/4A1609CE-8B14-4385-9EFC-C6D5A6893D7CDSC07401.jpg"
                   alt="Jenny Lee Headshot"
                   className="w-full h-full object-contain"
                 />
@@ -617,6 +617,14 @@ const Portfolio = () => {
                 </h3>
                 <div className="grid md:grid-cols-1 gap-6">
                   <div className="bg-primary p-6 rounded-lg shadow-custom flex flex-col gap-3">
+                    <div className="flex items-center gap-4">
+                      <div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center flex-shrink-0">
+                        <Award className="w-6 h-6 text-white" />
+                      </div>
+                      <p className="text-primary font-semibold font-serif">
+                        2026 SCPGA Women’s Section Champion
+                      </p>
+                    </div>
                     <div className="flex items-center gap-4">
                       <div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center flex-shrink-0">
                         <Award className="w-6 h-6 text-white" />
